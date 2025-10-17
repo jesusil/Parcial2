@@ -1,0 +1,62 @@
+body, html {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100vw;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background: url('fondo.2.jpg') center center; 
+    background-size: cover; 
+}
+
+/* Estilos para los participantes */
+.participante {
+    text-align: center;
+    padding: 20px;
+    background: url('imagen-fondo-participante.jpg') no-repeat center center;
+    background-size: cover;  /* Asegura que la imagen de fondo cubra todo el espacio */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el contenido dentro del contenedor */
+    justify-content: center; /* Alinea el contenido verticalmente */
+    background-color: rgba(255, 255, 255, 0.7); /* Fondo blanco semitransparente para que se vea el fondo */
+}
+
+/* Imagen del participante */
+.imagen-participante { 
+    width: 150px;  /* Ajusta el tamaño del ancho */
+    height: 150px; /* Ajusta el tamaño de la altura */
+    object-fit: cover;  /* Asegura que la imagen se recorte bien si no tiene las mismas proporciones */
+    margin-bottom: 10px; 
+    border-radius: 10px;  /* Bordes redondeados para la imagen */
+}
+
+/* Descripción del participante */
+.descripcion { 
+    text-align: center; 
+    margin-top: 10px; 
+    padding: 10px; 
+    background-color: #fff;  /* Fondo blanco para la sección de descripción */
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra ligera para dar profundidad */
+    width: 100%;  /* Asegura que la descripción ocupe el 100% del contenedor */
+}
+
+/* Título en la descripción */
+.descripcion h2 { 
+    margin-bottom: 5px; 
+    font-size: 18px;  /* Tamaño del título */
+    font-weight: bold;
+}
+
+/* Párrafos en la descripción */
+.descripcion p { 
+    font-size: 14px; 
+    color: #333; 
+    line-height: 1.5; /* Mejora la legibilidad */
+    word-wrap: break-word; /* Asegura que las palabras largas no se desborden */
+}
